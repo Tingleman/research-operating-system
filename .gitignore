@@ -1,0 +1,31 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Local databases and application data
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Backups and archives
+archive/
+backups/
+*.bak
+
+# Local research PDFs (stored in Supabase)
+papers/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db

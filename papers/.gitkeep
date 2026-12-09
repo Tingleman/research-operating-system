@@ -1,0 +1,1 @@
+Cloud PDFs are loaded from the private Supabase Storage bucket at runtime.
